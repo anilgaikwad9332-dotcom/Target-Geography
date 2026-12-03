@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12365a">
+  <meta name="description" content="Target Geography – Online learning platform">
+  <title>Target Geography | Learn once, apply everywhere</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Target Geography home">
+      <span class="brand-mark">TG</span>
+      <span><b>TARGET GEOGRAPHY</b><small>Learn once, apply everywhere.</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#lectures">Lectures</a><a href="#courses">Courses</a>
+      <a href="#notes">Notes</a><a href="#tests">Tests</a><a href="#admin">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">ONLINE LEARNING PLATFORM</span>
+        <h1>Geography शिका.<br><em>Concepts समजून घ्या.</em></h1>
+        <p>Live lectures, recorded classes, smart notes, map-based learning आणि exam-oriented tests — एकाच ठिकाणी.</p>
+        <div class="hero-actions"><a class="btn primary" href="#lectures">लेक्चर पाहा</a><a class="btn ghost" href="#courses">कोर्सेस पाहा</a></div>
+      </div>
+      <div class="hero-card">
+        <div class="globe">🌍</div><h3>Target Geography</h3>
+        <p>One concept – multiple exam questions approach</p>
+        <div class="mini-stats"><span><b>LIVE</b><small>Classes</small></span><span><b>PDF</b><small>Notes</small></span><span><b>MCQ</b><small>Practice</small></span></div>
+      </div>
+    </section>
+
+    <section class="section" id="lectures">
+      <div class="section-head"><div><span class="eyebrow">LEARN LIVE</span><h2>Live & Recorded Lectures</h2></div><span class="pill">YouTube Phase 1</span></div>
+      <div class="lecture-layout">
+        <div class="video-wrap"><div id="videoFrame" class="video-placeholder"><span>▶</span><b>लेक्चर निवडा</b><small>Admin Panel मधून YouTube link जोडा</small></div></div>
+        <aside class="lecture-list"><h3>उपलब्ध लेक्चर्स</h3><div id="lectureList"></div></aside>
+      </div>
+    </section>
+
+    <section class="section tinted" id="courses">
+      <div class="section-head"><div><span class="eyebrow">YOUR LEARNING PATH</span><h2>Popular Courses</h2></div></div>
+      <div class="cards">
+        <article class="course-card"><div class="course-icon">🗺️</div><span class="tag">FOUNDATION</span><h3>भौतिक भूगोल</h3><p>Geomorphology, Climatology आणि Oceanography.</p><a href="#lectures">लेक्चर्स पहा →</a></article>
+        <article class="course-card"><div class="course-icon">🇮🇳</div><span class="tag">INDIA</span><h3>भारताचा भूगोल</h3><p>नद्या, हवामान, मृदा, शेती आणि संसाधने.</p><a href="#notes">अभ्यास साहित्य →</a></article>
+        <article class="course-card"><div class="course-icon">📍</div><span class="tag">MAHARASHTRA</span><h3>महाराष्ट्राचा भूगोल</h3><p>प्रदेश, जिल्हे, नद्या, धरणे आणि नकाशे.</p><a href="#tests">सराव चाचणी →</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="notes">
+      <div class="section-head"><div><span class="eyebrow">STUDY MATERIAL</span><h2>PDF Notes</h2></div></div>
+      <div id="notesList" class="resource-list"><p class="muted">लवकरच अभ्यास साहित्य उपलब्ध होईल. Admin Panel मधून PDF link जोडा.</p></div>
+    </section>
+
+    <section class="section tinted" id="tests">
+      <div class="section-head"><div><span class="eyebrow">PRACTICE & IMPROVE</span><h2>MCQ Practice</h2></div></div>
+      <div class="test-box"><div><h3>स्वतःची तयारी तपासा</h3><p>विषयनिहाय प्रश्न, योग्य उत्तर आणि स्पष्टीकरण यांचा सराव.</p></div><button class="btn primary" id="sampleTest">नमुना प्रश्न सोडवा</button></div>
+      <div id="quizArea" class="quiz-area" hidden></div>
+    </section>
+
+    <section class="section" id="admin">
+      <div class="section-head"><div><span class="eyebrow">CONTENT MANAGEMENT</span><h2>Admin Panel – Demo</h2></div><span class="pill warning">Local prototype</span></div>
+      <div class="admin-note">ही सुरुवातीची चाचणी आवृत्ती आहे. येथे जोडलेला मजकूर सध्या फक्त याच ब्राउझरमध्ये साठवला जातो. विद्यार्थ्यांसाठी live publishing करण्यासाठी पुढील टप्प्यात सुरक्षित database आणि admin login जोडू.</div>
+      <div class="admin-grid">
+        <form id="lectureForm" class="panel"><h3>YouTube Lecture जोडा</h3><label>लेक्चरचे नाव<input id="lectureTitle" required placeholder="उदा. भारताची प्राकृतिक रचना"></label><label>YouTube URL<input id="lectureUrl" required type="url" placeholder="https://www.youtube.com/watch?v=..."></label><button class="btn primary">लेक्चर सेव्ह करा</button></form>
+        <form id="noteForm" class="panel"><h3>PDF Note Link जोडा</h3><label>नोट्सचे नाव<input id="noteTitle" required placeholder="उदा. भारताचा भूगोल – PDF"></label><label>PDF URL<input id="noteUrl" required type="url" placeholder="https://..."></label><button class="btn primary">नोट्स सेव्ह करा</button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer><b>TARGET GEOGRAPHY</b><p>Learn once, apply everywhere.</p><small>© <span id="year"></span> Target Geography. Learning made logical.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
